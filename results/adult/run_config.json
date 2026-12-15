@@ -1,0 +1,44 @@
+{
+  "dataset": "adult",
+  "data_dir": null,
+  "models": [
+    "mlp"
+  ],
+  "strategies": [
+    "random",
+    "group",
+    "group_label",
+    "cluster",
+    "hardness",
+    "influence"
+  ],
+  "rhos": [
+    0.01,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "splits": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "reps": 10,
+  "seed_reps": 10,
+  "retrain_seed": "vary",
+  "newton": false,
+  "test_size": 0.25,
+  "n_clusters": 20,
+  "include_sensitive": false,
+  "out": "/Users/jeffreyliu/Downloads/750project/deletion-stability/results",
+  "quick": false,
+  "n_rows": 48842,
+  "python": "3.14.3",
+  "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "sklearn": "1.10.0",
+  "started": "2026-12-15 11:05:40"
+}

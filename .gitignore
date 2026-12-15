@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+
+# raw data is downloaded separately (see README)
+data/
+
+# large per-run arrays; metrics CSVs, figures and tables are small and kept
+results/**/*.npz
+results/quick/
+figures/quick/
+tables/quick/
+results/backup_*/
